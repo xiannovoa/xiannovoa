@@ -9,7 +9,7 @@ I'm also exploring **machine unlearning and predictive process mining** as part 
 ## Featured Projects
 
 ### [Poultry Vision Monitoring](https://github.com/xiannovoa/poultry-vision-monitoring)
-Computer vision project focused on poultry weight estimation and disease detection using deep learning. Developed as part of a university project in collaboration with industry partners.
+End-to-end computer vision project covering on-farm data collection, dataset construction, bird detection, and weight estimation.
 
 ### [Cyclout](https://github.com/xiannovoa/cyclout)
 Web application helping road cyclists find low-traffic routes out of cities, combining OpenStreetMap with official traffic data.
